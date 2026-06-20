@@ -1,0 +1,10 @@
+.server/
+auth/
+*.deb
+*.log
+*.tmp
+.DS_Store
+__pycache__/
+*.pyc
+.vscode/
+.idea/
